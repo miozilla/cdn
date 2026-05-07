@@ -1,0 +1,18 @@
+{
+  "IPAddress": "34.54.107.125",
+  "IPProtocol": "TCP",
+  "creationTimestamp": "2026-05-04T04:06:48.793-07:00",
+  "description": "",
+  "fingerprint": "Kw8fPzvCBoQ=",
+  "id": "8833875307125916455",
+  "ipVersion": "IPV4",
+  "kind": "compute#forwardingRule",
+  "labelFingerprint": "42WmSpB8rSM=",
+  "loadBalancingScheme": "EXTERNAL_MANAGED",
+  "name": "miorcdnforntend000001",
+  "networkTier": "PREMIUM",
+  "portRange": "80-80",
+  "selfLink": "projects/qwiklabs-gcp-03-22007a61855d/global/forwardingRules/miorcdnforntend000001",
+  "selfLinkWithId": "https://www.googleapis.com/compute/beta/projects/qwiklabs-gcp-03-22007a61855d/global/forwardingRules/8833875307125916455",
+  "target": "projects/qwiklabs-gcp-03-22007a61855d/global/targetHttpProxies/cdn-lb-target-proxy"
+}
