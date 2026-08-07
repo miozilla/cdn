@@ -7,6 +7,9 @@ cdn : Cloud CDN | Content Delivery Network, Cache, Bucket, Load Balancer, Edge |
 - Create HTTP Load Balancer with Cloud CDN
 - Verify caching of bucket's content
 
+## Similar Skills Set
+- AWS : Amazon CloudFront
+- Azure : Azure Front Door + Azure CDN
 
 ## Cloud CDN 
 
